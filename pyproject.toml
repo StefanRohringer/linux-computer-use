@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linux-computer-use"
+version = "1.0.0"
+description = "Linux X11 desktop control (smooth-glide mouse, XKB QWERTZ/UTF-8 keyboard, Dual-View Fovea capture, optional Platonic JEPA vision) exposed as an MCP server & Antigravity plugin."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Stefan Rohringer" }]
+dependencies = [
+    "mcp>=1.0.0",
+    "Pillow>=9.0.0",
+]
+
+[project.optional-dependencies]
+vision = [
+    "numpy>=1.24.0",
+    "torch>=2.0.0",
+]
+
+[project.scripts]
+linux-cu = "linux_cu.cli:main"
+linux-cu-mcp = "linux_cu.mcp_server:main"
+linux-cu-agent = "linux_cu.local_agent:main"
+
+[tool.setuptools.packages.find]
+include = ["linux_cu*"]

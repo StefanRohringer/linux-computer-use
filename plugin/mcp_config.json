@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linux-computer-use": {
+      "command": "__REPO_DIR__/tools/mcp_antigravity.sh",
+      "args": []
+    }
+  }
+}

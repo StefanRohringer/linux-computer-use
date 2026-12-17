@@ -1,0 +1,14 @@
+{
+  "name": "linux-computer-use",
+  "displayName": "Linux Computer-Use (Maus, Tastatur & Vision)",
+  "version": "1.0.0",
+  "description": "Steuert den lokalen Linux-X11-Desktop sichtbar mit Maus (weiche 3t²-2t³ Fahrt, Klick, Drag, Scroll), deutscher QWERTZ-Tastatur und Dual-View-Fovea-Screen-Vision über den MCP-Server linux-computer-use.",
+  "author": "Stefan Rohringer",
+  "repository": "https://github.com/StefanRohringer/linux-computer-use",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Schau dir meinen aktuellen Linux-Bildschirm und alle offenen Fenster an.",
+    "Fahre die Maus sichtbar zum Taschenrechner oder Browser und bediene ihn live.",
+    "Öffne ein Fenster im Vordergrund, klicke ins Eingabefeld und tippe deutschen Text."
+  ]
+}
