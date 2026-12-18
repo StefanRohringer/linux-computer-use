@@ -723,7 +723,11 @@ def open_url(url: str, browser: str = "firefox") -> str:
     clean = url.strip()
     if not clean:
         raise ValueError("Empty URL.")
-    if "://" not in clean:
+    if "://" in clean:
+        pass
+    elif re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:(?!\d+(?:[/?#]|$))", clean):
+        raise ValueError("Only http:// and https:// URLs are allowed.")
+    else:
         clean = "https://" + clean
     low_url = clean.lower()
     if not (low_url.startswith("http://") or low_url.startswith("https://")):

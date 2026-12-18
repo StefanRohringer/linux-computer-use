@@ -1,5 +1,12 @@
 # Linux Computer-Use (MCP Server & Antigravity Plugin)
 
+[![CI](https://github.com/StefanRohringer/linux-computer-use/actions/workflows/ci.yml/badge.svg)](https://github.com/StefanRohringer/linux-computer-use/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+<p align="center">
+  <img src="assets/demo_dual_view.gif" width="100%" alt="Live X11 Dual-View Fovea demo: smooth-glide mouse, German UTF-8 XKB typing, and button click captured on Xvfb">
+</p>
+<p align="center"><sub>Captured live via <code>X11Controller.capture_dual_view()</code>, <code>glide_to()</code>, <code>click()</code>, and <code>type_text()</code> on a headless Xvfb display.</sub></p>
+
 Standalone Linux X11 desktop control & Dual-View Vision engine (exported from **Open OS**), packaged as an **MCP (`Model Context Protocol`) server**, **Antigravity plugin**, **CLI**, and optional **local vision agent** (Ollama / `llama-server`).
 
 ## Features
